@@ -65,7 +65,13 @@ O Hub não substitui o launcher oficial/Steam nem os downloads internos do jogo.
 
 Texto completo traduzido, incluindo legendas de cinemáticas e os textos em imagem (banner do passe, Natal, REWARD, Outpost Defense, Sub Menu, cartas do BUBBLE WAR), servidos em runtime pelo proxy do Hub.
 
-## 07 / SUPORTE, DOAÇÃO E DIREITOS
+## 07 / ARTE
+
+Arte oficial do jogo (feature graphic).
+
+<p align="center"><img src="./assets/feature.jpg" alt="GODDESS OF VICTORY: NIKKE — arte oficial" width="100%" /></p>
+
+## 08 / SUPORTE, DOAÇÃO E DIREITOS
 
 Relate problemas nas [Issues](https://github.com/ReinhardTDT/nikke-ptbr/issues). Informe a plataforma, a versão do jogo e do Hub, os passos e a mensagem de erro. Em problemas de tradução, inclua a tela e o texto observado. Remova informações pessoais antes de enviar registros.
 
